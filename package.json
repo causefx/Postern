@@ -10,9 +10,9 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "4.3.5",
-    "daisyui": "5.8.2",
+    "daisyui": "5.8.3",
     "esbuild": "0.28.2",
-    "motion": "14.14.0",
+    "motion": "15.0.2",
     "svgo": "4.1.0",
     "tailwindcss": "4.3.5"
   }
